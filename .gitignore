@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.vscode/
+
+logs/*.log
+
+reports/*.txt
+reports/*.csv
+
+data/*.json
+data/*.csv
